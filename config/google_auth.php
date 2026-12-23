@@ -5,8 +5,10 @@
  *   http://localhost/YATRA/callback.php  (or your virtual host URL + /callback.php)
  */
 
+require_once __DIR__ . '/env.php';
+
 if (!defined('GOOGLE_CLIENT_ID')) {
-    define('GOOGLE_CLIENT_ID', getenv('GOOGLE_CLIENT_ID') ?: '912134348453-3ieqcis5qbb3eq61pj4schh2cv2g3sli.apps.googleusercontent.com');
+    define('GOOGLE_CLIENT_ID', getenv('GOOGLE_CLIENT_ID') ?: '');
 }
 
 if (!defined('GOOGLE_CLIENT_SECRET')) {

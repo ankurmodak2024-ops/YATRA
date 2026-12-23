@@ -3,12 +3,14 @@
  * Admin authentication configuration and helper functions.
  */
 
+require_once __DIR__ . '/env.php';
+
 if (!defined('ADMIN_EMAIL')) {
     define('ADMIN_EMAIL', getenv('YATRA_ADMIN_EMAIL') ?: 'admin@gmail.com');
 }
 
 if (!defined('ADMIN_PASSWORD')) {
-    define('ADMIN_PASSWORD', getenv('YATRA_ADMIN_PASSWORD') ?: 'admin@123');
+    define('ADMIN_PASSWORD', getenv('YATRA_ADMIN_PASSWORD') ?: 'change_me');
 }
 
 if (!defined('ADMIN_NAME')) {

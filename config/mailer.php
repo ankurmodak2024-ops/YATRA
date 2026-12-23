@@ -6,19 +6,20 @@
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
+require_once __DIR__ . '/env.php';
 require_once dirname(__DIR__) . '/vendor/autoload.php';
 
 if (!defined('SMTP_HOST')) {
-    define('SMTP_HOST', 'smtp.gmail.com');
+    define('SMTP_HOST', getenv('SMTP_HOST') ?: 'smtp.gmail.com');
 }
 if (!defined('SMTP_PORT')) {
-    define('SMTP_PORT', 587);
+    define('SMTP_PORT', (int) (getenv('SMTP_PORT') ?: 587));
 }
 if (!defined('SMTP_USERNAME')) {
-    define('SMTP_USERNAME', 'ankurmodak2024@gmail.com');
+    define('SMTP_USERNAME', getenv('SMTP_USERNAME') ?: '');
 }
 if (!defined('SMTP_PASSWORD')) {
-    define('SMTP_PASSWORD', 'phmm nliu eoic kcyp');
+    define('SMTP_PASSWORD', getenv('SMTP_PASSWORD') ?: '');
 }
 if (!defined('SMTP_FROM_NAME')) {
     define('SMTP_FROM_NAME', 'YATRA');

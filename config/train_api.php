@@ -3,12 +3,14 @@
  * RailCore Indian Railways API v1 configuration and helper functions.
  */
 
+require_once __DIR__ . '/env.php';
+
 if (!defined('RAILCORE_BASE_URL')) {
-    define('RAILCORE_BASE_URL', 'https://ir.railcore.tech/v1');
+    define('RAILCORE_BASE_URL', getenv('RAILCORE_BASE_URL') ?: 'https://ir.railcore.tech/v1');
 }
 
 if (!defined('RAILCORE_API_KEY')) {
-    define('RAILCORE_API_KEY', 'rk_live_nZQAwWeGzSPcT1yB0e8h-kY-Yu-JCPjL');
+    define('RAILCORE_API_KEY', getenv('RAILCORE_API_KEY') ?: '');
 }
 
 /**

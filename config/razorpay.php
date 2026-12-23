@@ -3,12 +3,14 @@
  * Razorpay Payment Gateway configuration and helpers (Test Mode).
  */
 
+require_once __DIR__ . '/env.php';
+
 if (!defined('RAZORPAY_KEY_ID')) {
-    define('RAZORPAY_KEY_ID', 'rzp_test_TeyO6bVdbnPSbN');
+    define('RAZORPAY_KEY_ID', getenv('RAZORPAY_KEY_ID') ?: '');
 }
 
 if (!defined('RAZORPAY_KEY_SECRET')) {
-    define('RAZORPAY_KEY_SECRET', 'BhDX84Zzq3I8gFQUBRl33uij');
+    define('RAZORPAY_KEY_SECRET', getenv('RAZORPAY_KEY_SECRET') ?: '');
 }
 
 /**
